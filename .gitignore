@@ -1,0 +1,10 @@
+# Simulation & build artifacts
+*.vcd
+*.vvp
+*.exe
+build/
+
+# IDE & OS
+.vscode/
+Thumbs.db
+.DS_Store
